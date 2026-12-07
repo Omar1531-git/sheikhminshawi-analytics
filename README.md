@@ -48,4 +48,4 @@ docs/data_model.md     Fact and dimension tables used in the analysis
 Raw data isn't included because it contains visitor-level information. To run the script, place the exported CSVs in a local `data/` folder.
 
 ---
-Built by Omar Aly · [LinkedIn](https://www.linkedin.com/) · UNSW Computer Science
+Built by Omar Aly · [LinkedIn](www.linkedin.com/in/omar-aly67) · UNSW Computer Science
