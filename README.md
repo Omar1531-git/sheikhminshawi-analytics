@@ -4,6 +4,8 @@ I built [sheikhminshawi.com](https://sheikhminshawi.com), an audio streaming pla
 
 **📈 Live dashboard:** [Tableau Public](https://public.tableau.com/views/SheikhminshawiListeningDashboard/Sheikhminshawi_comListeningDashboard)
 
+![Sheikh Minshawi listening dashboard](docs/dashboard.png)
+
 ## Business questions
 1. How many people use the site, and how much do they listen?
 2. Do listeners finish what they start, and does that differ by platform?
@@ -15,7 +17,7 @@ I built [sheikhminshawi.com](https://sheikhminshawi.com), an audio streaming pla
 2. **Model:** organised it into a star schema (fact and dimension tables). See [`docs/data_model.md`](docs/data_model.md).
 3. **Clean:** removed early test traffic (before 12 Sep 2026) and excluded the "other"/unknown platform group.
 4. **Visualise:** built a Tableau dashboard with month-over-month KPIs, completion by platform and a listener map.
-5. **Dig deeper:** used Python (pandas) to explain *why* the platform gap exists. See [`analysis/insights.py`](analysis/insights.py).
+5. **Dig deeper:** used Python (pandas) to explain *why* the platform gap exists.
 
 ## Key findings (Sep – Nov 2026)
 | Finding | Evidence |
@@ -42,10 +44,10 @@ SQL (PostgreSQL) · Python (pandas) · Tableau · data modelling (star schema)
 
 ## Repository
 ```
-analysis/insights.py   Reproduces the key findings from the exported CSVs
 docs/data_model.md     Fact and dimension tables used in the analysis
+docs/dashboard.png     Dashboard screenshot
 ```
-Raw data isn't included because it contains visitor-level information. To run the script, place the exported CSVs in a local `data/` folder.
+Raw data isn't included because it contains visitor-level information.
 
 ---
-Built by Omar Aly · [LinkedIn](www.linkedin.com/in/omar-aly67) · UNSW Computer Science
+Built by Omar Aly · [LinkedIn](https://www.linkedin.com/in/omar-aly67) · UNSW Computer Science
